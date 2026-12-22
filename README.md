@@ -1,4 +1,4 @@
-# excel-hometab-practice
+# Data Analytics Practice - excel-hometab-practice
 
 MS Excel Home Tab practice workbook (`Home tab..xlsx`) covering:
 - Basic Ribbon
